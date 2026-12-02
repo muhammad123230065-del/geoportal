@@ -1,0 +1,131 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              110.50423610871756,
+              -7.740643868387579
+            ],
+            [
+              110.50442957409926,
+              -7.740636053161897
+            ],
+            [
+              110.50446293496795,
+              -7.741059000187801
+            ],
+            [
+              110.50425978906793,
+              -7.741073236227724
+            ],
+            [
+              110.50423610871756,
+              -7.740643868387579
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id_keg": "KP001",
+        "nama_lok": "Candi Plaosan",
+        "kecamatan": "Prambanan",
+        "kabupaten": "Klaten",
+        "provinsi": "Jawa Tengah",
+        "kegiatan": "Rekonstruksi dan evaluasi model 3D Candi Plaosan",
+        "metode": "SLAM LiDAR dan fotogrametri UAV oblique",
+        "produk": "Model 3D SfM, SLAM LiDAR, integrasi; evaluasi C2C/C2M",
+        "luas_m2": 1034.0888946615114
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.68230596370033,
+              -6.976465347156824
+            ],
+            [
+              106.68652673393174,
+              -6.974472467735136
+            ],
+            [
+              106.69119572720369,
+              -6.974225340432935
+            ],
+            [
+              106.69116962773589,
+              -6.977662600736566
+            ],
+            [
+              106.69132998621275,
+              -6.9795054223944435
+            ],
+            [
+              106.69143219255174,
+              -6.983883121632524
+            ],
+            [
+              106.69055093578642,
+              -6.9846543643294
+            ],
+            [
+              106.68645775380301,
+              -6.984726631285678
+            ],
+            [
+              106.6866074219875,
+              -6.9889505545775
+            ],
+            [
+              106.68193785913707,
+              -6.989082460600257
+            ],
+            [
+              106.68190498118557,
+              -6.9879496523499585
+            ],
+            [
+              106.68193998463582,
+              -6.9869894209254175
+            ],
+            [
+              106.68233834370669,
+              -6.985528637395552
+            ],
+            [
+              106.68238645691463,
+              -6.9828593699095185
+            ],
+            [
+              106.68233539833174,
+              -6.979326360047811
+            ],
+            [
+              106.68230596370033,
+              -6.976465347156824
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id_keg": "KP002",
+        "nama_lok": "Area SUTET-nDSM Bantargadung",
+        "kecamatan": "Bantargadung",
+        "kabupaten": "Sukabumi",
+        "provinsi": "Jawa Barat",
+        "kegiatan": "Ekstraksi informasi geometrik SUTET dan visualisasi nDSM",
+        "metode": "UAV LiDAR; DSM dan DTM; analisis geometri SUTET",
+        "produk": "Informasi geometri SUTET dan peta nDSM",
+        "luas_m2": 1305387.4520619262
+      }
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SUTET | GeoPortal MBKM</title><link rel="stylesheet" href="assets/style.css"><script defer src="assets/app.js"></script></head><body>
+
+<header><div class="shell top"><a class="brand" href="index.html"><span class="mark">G</span><span>GEO<span class="accent">PORTAL</span><small>IDS / MBKM 2026</small></span></a><nav><a href="index.html" class="">Beranda</a><a href="catalog.html" class="">Katalog data</a><a href="candi.html" class="">Candi Plaosan</a><a href="sutet.html" class="active">SUTET</a><a href="ndsm.html" class="">nDSM</a><a href="about.html" class="">Tentang</a><a href="webgis/">WebGIS 2D</a><a href="cog-v2/">Raster COG</a></nav><span class="local"><i></i> STATIC · WEB</span></div></header>
+
+<main class="shell">
+
+<div class="page-head"><a class="back" href="index.html">← Produk utama</a><p class="eyebrow">Analisis geometrik / Bantargadung · Sukabumi</p><h1>Infrastruktur SUTET</h1><p class="lead">Ekstraksi informasi geometrik infrastruktur berbasis point cloud LiDAR.</p></div>
+
+<section class="panel" style="margin:18px 0"><h2>Viewer Potree SUTET</h2><p>Eksplorasi point cloud bertingkat; penyimpanan online belum terhubung.</p><a class="btn" href="potree-v2/">Buka viewer Potree interaktif &rarr;</a></section>
+
+
+
+<div class="split"><section class="panel"><h2>Lokasi kegiatan</h2><img class="zoomable" src="assets/images/lokasi-sutet.jpg" alt="Peta lokasi SUTET dan nDSM" loading="lazy"></section><section class="panel"><h2>Informasi produk</h2><p>Ekstraksi informasi geometrik menara dan konduktor dari data LiDAR. Visualisasi point cloud dan tabel hasil ekstraksi tersedia pada halaman ini.</p><p class="muted">Data rinci infrastruktur tidak disertakan dalam paket website ini dan memerlukan izin sebelum dibagikan.</p></section></div>
+
+<section class="panel"><h2>Visualisasi point cloud SUTET</h2><p>Gunakan Potree untuk eksplorasi data bertingkat.</p><a class="button" href="potree-v2/">Buka Potree interaktif &rarr;</a></section>
+
+<style>
+
+#sutet-results{margin-top:18px;color:#173b32} #sutet-results .sr-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:16px 0} #sutet-results .sr-kpi{padding:14px;border:1px solid #d5dfd9;background:#f3f7f4;border-radius:10px} #sutet-results .sr-kpi strong{font-size:24px;display:block;margin:4px 0} #sutet-results .sr-kpi small{color:#50665d} #sutet-results .sr-scroll{overflow:auto;margin:10px 0 18px} #sutet-results table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px;white-space:nowrap} #sutet-results th,#sutet-results td{padding:10px;text-align:right;border-bottom:1px solid #dce5df} #sutet-results th{background:#e6eee8;color:#173b32} #sutet-results td:first-child,#sutet-results th:first-child{text-align:left} #sutet-results tbody tr:nth-child(even){background:#f6f8f6} #sutet-results .sr-note{font-size:13px;color:#53675e;line-height:1.6} #sutet-results details{margin-top:14px} #sutet-results summary{cursor:pointer;font-weight:600} #sutet-results h3{margin-top:24px} #sutet-results .sr-bar{display:flex;align-items:center;gap:8px;font-size:13px;margin:6px 0} #sutet-results .sr-bar span:first-child{width:64px} #sutet-results .sr-track{flex:1;background:#e8eee9;border-radius:4px;height:12px} #sutet-results .sr-fill{height:100%;background:#44876c;border-radius:4px}
+
+</style>
+
+<section class="panel" id="sutet-results">
+
+<p class="eyebrow">HASIL EKSTRAKSI / DATA LOKAL</p><h2>Informasi geometrik SUTET</h2><p>Ringkasan hasil ekspor menara dan konduktor dari pengolahan point cloud LiDAR.</p>
+
+<div class="sr-kpis"><div class="sr-kpi"><small>Menara</small><strong>7</strong><small>Record ekspor</small></div><div class="sr-kpi"><small>Bentang</small><strong>6</strong><small>12 record konduktor</small></div><div class="sr-kpi"><small>Tinggi rata-rata</small><strong>61,83 m</strong><small>7 menara</small></div><div class="sr-kpi"><small>Andongan titik sampel</small><strong>2,49–9,11 m</strong><small>12 record utama</small></div></div>
+
+<h3>Tinggi menara</h3><div class="sr-scroll"><table><thead><tr><th>ID ekspor</th><th>Elevasi dasar (m)</th><th>Tinggi (m)</th><th>Elevasi puncak hitung (m)</th></tr></thead><tbody><tr><td>01</td><td>266,132</td><td>63,062</td><td>329,194</td></tr>
+
+<tr><td>02</td><td>265,583</td><td>60,670</td><td>326,253</td></tr>
+
+<tr><td>03</td><td>252,386</td><td>65,248</td><td>317,634</td></tr>
+
+<tr><td>04</td><td>255,504</td><td>54,410</td><td>309,914</td></tr>
+
+<tr><td>05</td><td>230,636</td><td>63,751</td><td>294,387</td></tr>
+
+<tr><td>06</td><td>244,512</td><td>61,846</td><td>306,358</td></tr>
+
+<tr><td>07</td><td>232,898</td><td>63,791</td><td>296,689</td></tr>
+
+</tbody></table></div>
+
+<p class="sr-note">Sumber: hasil_ekstraksi_geomatrik. Elevasi puncak dihitung sebagai elevasi dasar + tinggi. Urutan ID mengikuti ekspor menara, bukan penomoran bentang konduktor.</p>
+
+<h3>Distribusi tinggi menara</h3><div class="sr-bar"><span>ID 01</span><div class="sr-track"><div class="sr-fill" style="width:90.089%"></div></div><span>63,06 m</span></div><div class="sr-bar"><span>ID 02</span><div class="sr-track"><div class="sr-fill" style="width:86.671%"></div></div><span>60,67 m</span></div><div class="sr-bar"><span>ID 03</span><div class="sr-track"><div class="sr-fill" style="width:93.211%"></div></div><span>65,25 m</span></div><div class="sr-bar"><span>ID 04</span><div class="sr-track"><div class="sr-fill" style="width:77.729%"></div></div><span>54,41 m</span></div><div class="sr-bar"><span>ID 05</span><div class="sr-track"><div class="sr-fill" style="width:91.073%"></div></div><span>63,75 m</span></div><div class="sr-bar"><span>ID 06</span><div class="sr-track"><div class="sr-fill" style="width:88.351%"></div></div><span>61,85 m</span></div><div class="sr-bar"><span>ID 07</span><div class="sr-track"><div class="sr-fill" style="width:91.130%"></div></div><span>63,79 m</span></div>
+
+<h3>Geometri bentang dan andongan konduktor</h3><div class="sr-scroll"><table><thead><tr><th>File</th><th>Bentang (ID ekspor)</th><th>Span horizontal (m)</th><th>Z awal (m)</th><th>Z sampel (m)</th><th>Z akhir (m)</th><th>Andongan di sampel (m)</th></tr></thead><tbody><tr><td>11</td><td>01–02</td><td>356,73</td><td>298,57</td><td>288,15</td><td>293,92</td><td>8,04</td></tr>
+
+<tr><td>12</td><td>01–02</td><td>356,74</td><td>298,60</td><td>288,17</td><td>293,61</td><td>7,87</td></tr>
+
+<tr><td>01</td><td>02–03</td><td>221,77</td><td>293,65</td><td>281,16</td><td>275,18</td><td>3,02</td></tr>
+
+<tr><td>02</td><td>02–03</td><td>221,72</td><td>293,65</td><td>281,16</td><td>275,35</td><td>3,11</td></tr>
+
+<tr><td>03</td><td>03–04</td><td>207,04</td><td>275,96</td><td>276,16</td><td>284,94</td><td>4,40</td></tr>
+
+<tr><td>04</td><td>03–04</td><td>206,61</td><td>275,61</td><td>276,20</td><td>285,19</td><td>4,32</td></tr>
+
+<tr><td>05</td><td>04–05</td><td>247,79</td><td>285,85</td><td>275,05</td><td>277,60</td><td>6,57</td></tr>
+
+<tr><td>06</td><td>04–05</td><td>247,54</td><td>285,44</td><td>275,07</td><td>277,25</td><td>6,17</td></tr>
+
+<tr><td>07</td><td>05–06</td><td>179,18</td><td>276,51</td><td>268,79</td><td>266,39</td><td>2,49</td></tr>
+
+<tr><td>08</td><td>05–06</td><td>179,07</td><td>277,28</td><td>268,81</td><td>266,74</td><td>3,02</td></tr>
+
+<tr><td>09</td><td>06–07</td><td>336,04</td><td>266,94</td><td>256,24</td><td>263,84</td><td>9,11</td></tr>
+
+<tr><td>10</td><td>06–07</td><td>336,25</td><td>266,90</td><td>256,26</td><td>263,79</td><td>9,05</td></tr>
+
+</tbody></table></div>
+
+<p class="sr-note">Sumber: sag.zip, 12 record. Span dihitung dari jarak horizontal kedua titik attachment. Andongan di titik sampel dihitung sebagai selisih elevasi garis lurus penghubung attachment pada proyeksi horizontal titik sampel terhadap elevasi titik sampel tersebut. Nilai ini bukan otomatis andongan maksimum atau vertical clearance. Nomor bentang pada ekspor konduktor tidak identik dengan ID pada tabel menara; tidak dilakukan penggabungan ID.</p>
+
+<details><summary>Record catenary tambahan</summary><div class="sr-scroll"><table><thead><tr><th>Bentang</th><th>Span horizontal (m)</th><th>Z awal (m)</th><th>Z sampel (m)</th><th>Z akhir (m)</th><th>Andongan di sampel (m)</th></tr></thead><tbody><tr><td>06–07</td><td>335,26</td><td>286,34</td><td>274,76</td><td>284,23</td><td>10,50</td></tr>
+
+</tbody></table></div><p class="sr-note">Sumber: ekstraksi_cetenary. Ditampilkan terpisah karena hubungan record ini dengan 12 record utama belum terverifikasi. Kolom numerik terakhir pada file tanpa header tidak digunakan dalam perhitungan.</p></details>
+
+<h3>Catatan interpretasi</h3><p class="sr-note">Vertical clearance belum dihitung dari berkas ini karena tidak tersedia elevasi permukaan tanah/objek di bawah konduktor pada lokasi pengukuran. Angka tidak digunakan untuk menyatakan kepatuhan terhadap standar teknis. CRS dan datum vertikal tetap memerlukan verifikasi. Visualisasi dan tabel ini untuk demonstrasi lokal MBKM.</p>
+
+</section>
+
+</main><footer class="shell"><span>GEO<span class="accent">PORTAL</span> / MBKM 2026</span><span>Teknik Geomatika · Institut Teknologi Sumatera · Portofolio MBKM</span></footer>
+
+<dialog id="lightbox"><button id="close-image" aria-label="Tutup gambar">×</button><img alt="Pratinjau diperbesar"></dialog></body></html>
+
